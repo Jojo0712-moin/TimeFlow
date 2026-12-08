@@ -1,10 +1,13 @@
 
+
 {
+  "id": "./",
   "name": "TimeFlow",
   "short_name": "TimeFlow",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
+  "display_override": ["standalone"],
   "background_color": "#ffffff",
   "theme_color": "#ffffff"
 }

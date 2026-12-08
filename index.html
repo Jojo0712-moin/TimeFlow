@@ -895,5 +895,16 @@ function feuerwerkZeichnen() {
 }
 </script>
 
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("TimeFlow ist offline bereit!"))
+      .catch((error) => console.error("Offline-Fehler:", error));
+  });
+}
+</script>
+
 </body>
 </html>

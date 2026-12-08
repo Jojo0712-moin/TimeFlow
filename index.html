@@ -913,5 +913,16 @@ if ("serviceWorker" in navigator) {
 }
 </script>
 
+<script>
+alert(
+  "TimeFlow-Test\n\n" +
+  "Standalone: " + window.navigator.standalone + "\n" +
+  "Display-Modus: " +
+  (window.matchMedia("(display-mode: standalone)").matches
+    ? "App"
+    : "Safari")
+);
+</script>
+    
 </body>
 </html>
